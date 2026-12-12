@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>23 yoshingiz muborak, Marjona opajonim ♡</title>
+
+  <!-- Google Fonts: Playfair Display & Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Asosiy stillar fayli -->
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+  <!-- Orqa fonda asta uchib yuruvchi yurakcha va gullar -->
+  <div id="floating-container" class="floating-container" aria-hidden="true"></div>
+
+  <!-- Minimalist yuqori menyu -->
+  <header id="navbar" class="navbar">
+    <nav class="nav-inner" aria-label="Asosiy menyu">
+      <a href="#hero" class="nav-brand">Marjona <span class="accent-heart">♡</span></a>
+      <ul class="nav-links">
+        <li><a href="#intro">Kirish</a></li>
+        <li><a href="#gallery">Xotiralar</a></li>
+        <li><a href="#letter">Maktub</a></li>
+        <li><a href="#closing">23 yosh</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         A. ASOSIY KUTIB OLISH BO'LIMI (HERO)
+         ========================================== -->
+    <section id="hero" class="hero">
+      <div class="hero-card">
+        <!-- Nafis lenta (bantik) bezagi -->
+        <div class="hero-ornament hero-animate" style="--delay: 0.1s;">
+          <svg class="ribbon-svg" viewBox="0 0 120 52" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M60 26C52 14 32 8 24 16C18 22 28 32 56 28" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M60 26C68 14 88 8 96 16C102 22 92 32 64 28" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M58 28C51 35 45 43 39 48" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M62 28C69 35 75 43 81 48" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <circle cx="60" cy="27" r="3.5" fill="currentColor"/>
+          </svg>
+        </div>
+
+        <p class="hero-kicker hero-animate" style="--delay: 0.25s;">
+          Yigirma uchinchi bob &middot; Raqamli xotiralar daftari
+        </p>
+
+        <h1 class="hero-title hero-animate" style="--delay: 0.45s;">
+          23 yoshingiz muborak,<br />
+          <span class="italic-name">Marjona opajonim ♡</span>
+        </h1>
+
+        <p class="hero-subtitle hero-animate" style="--delay: 0.65s;">
+          Faqat siz uchun, cheksiz mehr bilan yaratilgan kichik bir olam.
+        </p>
+
+        <div class="hero-actions hero-animate" style="--delay: 0.85s;">
+          <button id="open-surprise-btn" class="btn-primary" type="button">
+            Sovg'angizni oching ♡
+          </button>
+        </div>
+      </div>
+
+      <!-- Pastga yo'naltiruvchi belgi -->
+      <div class="scroll-cue hero-animate" style="--delay: 1.1s;" aria-hidden="true">
+        <span>Pastga suring</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         B. TUG'ILGAN KUN KIRISH BO'LIMI
+         ========================================== -->
+    <section id="intro" class="section intro-section">
+      <div class="container narrow">
+        <div class="editorial-tag reveal">23-bob &mdash; Boshlanish uchun iliq so'z</div>
+
+        <h2 class="section-title reveal">
+          Har bir kunga olib kiradigan nur,<br />
+          iliqlik va nafosatingiz uchun.
+        </h2>
+
+        <div class="divider-ornament reveal" aria-hidden="true">
+          <span class="divider-line"></span>
+          <svg class="flower-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 4C13.5 6.5 13.5 9.5 12 12C10.5 9.5 10.5 6.5 12 4Z" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M12 20C13.5 17.5 13.5 14.5 12 12C10.5 14.5 10.5 17.5 12 20Z" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M4 12C6.5 10.5 9.5 10.5 12 12C9.5 13.5 6.5 13.5 4 12Z" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M20 12C17.5 10.5 14.5 10.5 12 12C14.5 13.5 17.5 13.5 20 12Z" stroke="currentColor" stroke-width="1.2"/>
+            <circle cx="12" cy="12" r="1.6" fill="currentColor"/>
+          </svg>
+          <span class="divider-line"></span>
+        </div>
+
+        <p class="intro-text reveal">
+          Bugun hamma narsa faqat siz haqingizda — beg'ubor qalbingiz, sokin kuchingiz,
+          samimiy kulgingiz va sizni shunchalik suyukli qiladigan har bir lahzangiz haqida.
+          Yigirma uch yosh — hayotingizdagi eng go'zal va yorqin sahifalarning boshlanishi.
+          Eng sevimli xotiralarimizni va sizga bo'lgan eng ezgu tilaklarimni jamlash uchun
+          internetning shu kichik bir burchagini faqat sizga atadim, opajonim.
+        </p>
+
+        <div class="intro-details reveal">
+          <div class="detail-pill">23 yillik nafosat</div>
+          <div class="detail-pill">Cheksiz xotiralar</div>
+          <div class="detail-pill">Mehr bilan yaratilgan</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         C. FOTO GALEREYA — ASOSIY QISM
+         ========================================== -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="editorial-tag">Xotiralar to'plami</div>
+          <h2 class="section-title">Kichik lahzalar va eng sevimli xotiralar</h2>
+          <p class="section-subtitle">
+            Tabassumlar, iliq kunlar va sizni 23 yoshga olib kelgan eng go'zal onlardan parchalar.
+          </p>
+        </div>
+
+        <!-- Pinterest uslubidagi Masonry galereya (script.js orqali 15 ta rasm qo'shiladi) -->
+        <div id="gallery-grid" class="masonry-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         D. SHAXSIY TABRIK MAKTUBI
+         ========================================== -->
+    <section id="letter" class="section letter-section">
+      <div class="container narrow">
+        <article class="letter-paper reveal">
+          <!-- Vintaj konvert muhri -->
+          <div class="letter-seal" aria-hidden="true">
+            <span>23</span>
+          </div>
+
+          <p class="letter-date">23 yoshingiz muborak bo'lsin</p>
+          <h2 class="letter-salutation">Aziz Marjona opajonim,</h2>
+
+          <div class="letter-body">
+            <p>
+              23 yoshingiz muborak bo'lsin, hayotimdagi eng go'zal va mehribon opajonim!
+              Sizning qanday nafis, dono va qalbi toza inson ekaningizni ko'rib doim
+              faxrlanaman. Sizda shunday bir ajoyib xislat borki, qaysi davraga kirsangiz,
+              o'sha yer birdan iliqlik, sokinlik va nurga to'ladi.
+            </p>
+            <p>
+              Birga kulgan har bir lahzamiz, yarim tungacha cho'zilgan samimiy
+              suhbatlarimiz, har doim bergan maslahatlaringiz, qiyin paytlardagi
+              daldangiz va yillar davomida birga to'plagan barcha xotiralarimiz uchun
+              sizga cheksiz rahmat. Vaqt qanchalik tez o'tmasin, siz bilan o'tgan o'sha
+              beg'ubor onlar doim qalbimning eng to'rida qoladi.
+            </p>
+            <p>
+              23 yoshingizga qadam qo'yar ekansiz, sizga chinakam baxt, osoyishta tonglar
+              va eng go'zal yangi boshlanishlarni tilayman. Qalbingizda asrab yurgan
+              barcha orzularingiz eng chiroyli tarzda ro'yobga chiqsin. Siz doim
+              xotirjamlikka, quvonchga va cheksiz mehrga munosib ekaningizni hech qachon unutmang.
+            </p>
+            <p>
+              O'zingizga xos sokin va betakror nuringiz bilan porlashda davom eting. Qanday
+              marralarni zabt etmang, men doim yoningizda bo'lib, sizga hammadan ko'ra
+              ko'proq ishonib va quvonib turaman.
+            </p>
+          </div>
+
+          <div class="letter-closing">
+            <p class="closing-line">Cheksiz mehr va hurmat bilan,</p>
+            <p class="closing-signature">Singlingiz ♡</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         E. YAKUNIY BO'LIM VA 23 YOSHLIK ORZU QUTISI
+         ========================================== -->
+    <section id="closing" class="section closing-section">
+      <div class="container narrow closing-card reveal">
+        <!-- Nafis yurakcha bezagi -->
+        <svg class="closing-ornament" viewBox="0 0 64 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M8 20H22" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+          <path d="M42 20H56" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+          <path d="M32 28C32 28 24 22.8 24 17.5C24 14.8 26.2 13 28.5 13C30.1 13 31.4 13.9 32 15.1C32.6 13.9 33.9 13 35.5 13C37.8 13 40 14.8 40 17.5C40 22.8 32 28 32 28Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+        </svg>
+
+        <h2 class="closing-title">Yana bir bor tug'ilgan kuningiz muborak!</h2>
+        <p class="closing-subtitle">23 yosh — hayotingizning eng go'zal sahifasi.</p>
+
+        <!-- 23 yoshlik orzuni yozish va saqlash qismi -->
+        <div class="wish-box">
+          <p class="wish-prompt">23 yoshingiz uchun eng ezgu orzuingizni yozib qoldiring</p>
+
+          <!-- Orzu yozish formasi -->
+          <form id="wish-form" class="wish-form">
+            <textarea
+              id="wish-input"
+              class="wish-textarea"
+              rows="3"
+              maxlength="300"
+              placeholder="Masalan: Bu yil menga eng go'zal imkoniyatlar, xotirjamlik va unutilmas baxtli onlarni olib kelsin..."
+              aria-label="23 yoshingiz uchun orzuingiz"
+            ></textarea>
+            <button type="submit" class="btn-primary">
+              Orzuni saqlash ♡
+            </button>
+          </form>
+
+          <!-- Saqlangan orzuni ko'rsatuvchi karta -->
+          <div id="wish-saved-view" class="wish-saved-card hidden">
+            <span class="wish-saved-badge">23 yoshlik orzuingiz ♡</span>
+            <blockquote id="wish-saved-text" class="wish-saved-text"></blockquote>
+            <div class="wish-saved-footer">
+              <span id="wish-saved-date" class="wish-saved-date"></span>
+              <button id="wish-edit-btn" class="wish-edit-btn" type="button">
+                Tahrirlash
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <p class="personal-signature">Mehr bilan yaratildi, singlingiz ♡</p>
+      </div>
+    </section>
+  </main>
+
+ <!-- ==========================================
+       MAXSUS FON MUSIQASI PLEYERI (PLAYLIST BILAN)
+       ========================================== -->
+  <audio id="bg-music" preload="metadata"></audio>
+
+  <aside id="music-player" class="music-player" aria-label="Fon musiqasi pleyeri">
+    <!-- Aylanuvchi vintaj plastinka belgisi -->
+    <div class="music-disc" aria-hidden="true">
+      <div class="music-disc-center">♡</div>
+    </div>
+
+    <!-- Qo'shiq nomi va vaqt yo'lakchasi -->
+    <div class="music-info">
+      <div class="music-header">
+        <p id="music-title" class="music-title">Marjona uchun ♡</p>
+        <span id="music-time" class="music-time">0:00 / 0:00</span>
+      </div>
+
+      <input
+        id="music-progress"
+        class="music-progress"
+        type="range"
+        min="0"
+        max="100"
+        value="0"
+        step="0.1"
+        aria-label="Musiqa vaqtini boshqarish"
+      />
+    </div>
+
+    <!-- Boshqaruv tugmalari: Oldingi / Play-Pause / Keyingi -->
+    <div class="music-controls">
+      <button id="music-prev" class="music-step-btn" type="button" aria-label="Oldingi qo'shiq">
+        &#8249;
+      </button>
+
+      <button
+        id="music-toggle"
+        class="music-play-btn"
+        type="button"
+        aria-label="Musiqani yoqish"
+        aria-pressed="false"
+      >
+        <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.5v13l11-6.5-11-6.5z" />
+        </svg>
+        <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <rect x="6.5" y="5.5" width="4" height="13" rx="1.2" />
+          <rect x="13.5" y="5.5" width="4" height="13" rx="1.2" />
+        </svg>
+      </button>
+
+      <button id="music-next" class="music-step-btn" type="button" aria-label="Keyingi qo'shiq">
+        &#8250;
+      </button>
+    </div>
+  </aside>
+
+  <!-- ==========================================
+       RASMLARNI KATTA KO'RISH OYNASI (LIGHTBOX)
+       ========================================== -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Rasmni katta ko'rish">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Yopish">&times;</button>
+    <button id="lightbox-prev" class="lightbox-nav prev" type="button" aria-label="Oldingi rasm">&#8249;</button>
+
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+
+    <button id="lightbox-next" class="lightbox-nav next" type="button" aria-label="Keyingi rasm">&#8250;</button>
+  </div>
+
+  <!-- Qisqa xabar oynachasi (Toast) -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Asosiy JavaScript fayli -->
+  <script src="app.js"></script>
+</body>
+</html>
